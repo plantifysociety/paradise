@@ -1,6 +1,6 @@
 # Paradise Community Garden
 
-The page shown at https://www.plantify.org/paradise-community-garden.html, published from this repository at https://plantifysociety.github.io/paradise/.
+The page shown at https://www.plantify.org/paradise, published from this repository at https://plantifysociety.github.io/paradise/.
 
 ## Change text or photos
 
