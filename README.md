@@ -13,6 +13,7 @@ Open https://plantifysociety.github.io/paradise/admin/index.html and log in to T
 - `content/page.json`: the page's words and photo names. Tina edits this file.
 - `uploads/`: photos and the videos. Tina adds new photos here.
 - `index.html`: the page's design. Words and photos in it are replaced by `content/page.json` when the page is published, so change those in Tina. The menu, footer and layout are edited here.
+- `brand/plantify-org/`: header pictures and the Home video used by plantify.org itself (Home, Healthy Soil, Grow With Us, Newsletter). Not used on this page, but deleting them blanks those headers.
 - `site/page.mjs`: which content goes where on the page.
 - `tina/config.ts`: the fields the editor shows.
 - `.github/workflows/publish.yml`: builds and publishes on every change to `main`.
