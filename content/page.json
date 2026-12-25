@@ -1,0 +1,298 @@
+{
+  "description": "Open to the public every Sunday, 11 AM to 2 PM.",
+  "hero": {
+    "heading": "Paradise Community Garden",
+    "line": "Open Sundays, 11 AM to 2 PM · 20095 Mission Blvd, Hayward",
+    "photos": [
+      {
+        "photo": "/uploads/paradise/hero-02-pergola-beds.webp",
+        "photoAlt": "Raised beds and the pergola at Paradise Community Garden",
+        "photoFocus": "52% 55%"
+      },
+      {
+        "photo": "/uploads/paradise/happens/og-garden-wide.webp",
+        "photoAlt": "The Paradise garden beds with neighbors working in the distance",
+        "photoFocus": "50% 50%"
+      },
+      {
+        "photo": "/uploads/paradise/hero-compost-crawl.webp",
+        "photoAlt": "Neighbors gathered among sunflowers under the shade sail at Paradise Community Garden",
+        "photoFocus": "50% 50%"
+      }
+    ]
+  },
+  "happens": {
+    "heading": "What happens here",
+    "items": [
+      {
+        "title": "Open garden",
+        "meta": "Sundays, 11 AM to 2 PM · Drop in",
+        "text": "Tend the beds, plant, harvest, and talk with the team. Drop in.\n\nIn partnership with ForestR.",
+        "photos": [
+          {
+            "photo": "/uploads/paradise/happens/og-watering-grow-bags.webp",
+            "photoAlt": "Two volunteers watering seedlings in grow bags on a pallet",
+            "photoFocus": "36% 50%"
+          },
+          {
+            "photo": "/uploads/paradise/happens/og-digging-by-fence.webp",
+            "photoAlt": "Volunteers digging a bed beside the picket fence",
+            "photoFocus": "21% 50%"
+          },
+          {
+            "photo": "/uploads/paradise/happens/og-planting-rows.webp",
+            "photoAlt": "Neighbors planting a new row of seedlings",
+            "photoFocus": "73% 50%"
+          },
+          {
+            "photo": "/uploads/paradise/happens/og-garden-wide.webp",
+            "photoAlt": "The Paradise garden beds with neighbors working in the distance",
+            "photoFocus": "60% 50%"
+          }
+        ]
+      },
+      {
+        "title": "Grow With Us",
+        "meta": "Seasonal program",
+        "text": "The seasonal program. Schedule below.",
+        "photos": [
+          {
+            "photo": "/uploads/paradise/happens/gwu-talk-whiteboard.webp",
+            "photoAlt": "A Grow With Us talk at the whiteboard in the garden",
+            "photoFocus": "30% 50%"
+          },
+          {
+            "photo": "/uploads/paradise/happens/gwu-speaker.webp",
+            "photoAlt": "A Grow With Us speaker with a headset mic",
+            "photoFocus": "62% 50%"
+          },
+          {
+            "photo": "/uploads/paradise/happens/gwu-group-seated.webp",
+            "photoAlt": "Families seated in garden chairs for a Grow With Us session",
+            "photoFocus": "56% 50%"
+          },
+          {
+            "photo": "/uploads/paradise/happens/gwu-grow-bags.webp",
+            "photoAlt": "Grow bags of young greens"
+          }
+        ]
+      },
+      {
+        "title": "Class visits",
+        "meta": "For teachers",
+        "text": "San Lorenzo High and Cherryland Elementary have brought classes to the garden for rotating stations: botany, seed rescue, and the goats. Teachers, write to community@plantify.org to set one up.",
+        "photos": [
+          {
+            "photo": "/uploads/paradise/happens/cv-radish-harvest.webp",
+            "photoAlt": "A student in orange gloves holding up a freshly pulled radish",
+            "photoFocus": "50% 50%"
+          },
+          {
+            "photo": "/uploads/paradise/happens/cv-smiling-girl.webp",
+            "photoAlt": "A young student smiling during a garden visit",
+            "photoFocus": "46% 50%"
+          },
+          {
+            "photo": "/uploads/paradise/happens/cv-harvest-greens.webp",
+            "photoAlt": "Students harvesting greens with gloves",
+            "photoFocus": "66% 50%"
+          },
+          {
+            "photo": "/uploads/paradise/happens/cv-watering-from-above.webp",
+            "photoAlt": "Young students watering plants, seen from above",
+            "photoFocus": "66% 50%"
+          }
+        ]
+      }
+    ]
+  },
+  "program": {
+    "heading": "Grow With Us",
+    "label": "Seasonal program",
+    "text": "Participants are assigned their own plants and follow them through to harvest, learning soil, composting, pest management and irrigation.",
+    "photo": "/uploads/paradise/gwu-banner-group-seated-2560.webp",
+    "photoFocus": "50% 62%",
+    "linkLabel": "See Grow With Us",
+    "link": "https://www.plantify.org/grow-with-us.html",
+    "credit": "Grow With Us is funded by Alameda County CDBG."
+  },
+  "schedule": {
+    "hours": "Sundays 11am–2pm",
+    "days": [
+      {
+        "date": "2026-12-06",
+        "title": "Building and turning the compost pile",
+        "kind": "Workday",
+        "text": "Turn the pile and spread finished compost on the beds.",
+        "more": "Part of Grow With Us: Book One, Water. Beginners welcome.",
+        "photo": "/uploads/schedule/sep-dry-stalks.jpg",
+        "color": "#6E6A5F"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Compost Day",
+        "kind": "Workshop",
+        "text": "A short talk on compost, then a hands-on workday.",
+        "more": "We harvest finished compost from the bays and build the next pile over the air pipes.\n\nFinished compost to take home while it lasts.",
+        "photo": "/uploads/schedule/compost-02-bin-demo.jpg",
+        "photos": [
+          {
+            "photo": "/uploads/schedule/sep-compost-sifting.jpg",
+            "photoAlt": "Sifting finished compost"
+          },
+          {
+            "photo": "/uploads/schedule/sep-compost-bags.jpg",
+            "photoAlt": "Bags of finished compost ready to give away"
+          }
+        ],
+        "color": "#665F52"
+      },
+      {
+        "date": "2026-12-20",
+        "title": "Catching rainwater",
+        "kind": "Learning lab",
+        "text": "Where to put a rain catchment, what to build it from, and how to store the water.",
+        "more": "Part of Grow With Us: Book One, Water.",
+        "photo": "/uploads/schedule/gallery-15-hands-greens.jpg",
+        "color": "#5E6656"
+      },
+      {
+        "date": "2026-12-27",
+        "title": "Winter potluck",
+        "kind": "Community Connect",
+        "text": "Bring a dish to share. We’ll have a small campfire and a camp stove going.",
+        "more": "Tell us you’re coming on the [Grow With Us page](https://www.plantify.org/grow-with-us.html).\n\nThere is also crop care and garden upkeep for anyone who wants to work in the beds.",
+        "photo": "/uploads/schedule/sep-cooking-table.jpg",
+        "color": "#6B5A4C"
+      },
+      {
+        "date": "2027-01-03",
+        "title": "Phase two begins",
+        "kind": "Learning lab",
+        "text": "We celebrate the season so far and go over what comes next.",
+        "more": "On the list: new skills, food handler certificates, compost and tomato plants.",
+        "photo": "/uploads/schedule/gallery-01-pergola-gathering.jpg",
+        "color": "#62654F"
+      },
+      {
+        "date": "2027-01-10",
+        "title": "Crop care and garden upkeep",
+        "kind": "Workday",
+        "text": "Care for the winter crops and keep the garden in shape.",
+        "more": "Optional afterward: native planting at Heirloom East Bay.",
+        "photo": "/uploads/schedule/gallery-13-weeding-bed.jpg",
+        "color": "#62654F"
+      },
+      {
+        "date": "2027-01-17",
+        "title": "Tomato row and compost pile",
+        "kind": "Workday",
+        "text": "Turn the horseshoe tomato row and build up the compost pile.",
+        "more": "We save the purple tomato plants before the row gets turned.",
+        "photo": "/uploads/schedule/sep-compost-sifting.jpg",
+        "color": "#665F52"
+      },
+      {
+        "date": "2027-01-24",
+        "title": "Building a rainwater catchment",
+        "kind": "Learning lab",
+        "text": "Put a rain catchment together at the garden.",
+        "more": "We also compare one central system with several smaller ones.",
+        "photo": "/uploads/schedule/gallery-15-hands-greens.jpg",
+        "color": "#5E6656"
+      },
+      {
+        "date": "2027-01-31",
+        "title": "Crop care and garden upkeep",
+        "kind": "Workday",
+        "text": "Care for the winter crops and keep the garden in shape.",
+        "more": "Beginners welcome.",
+        "photo": "/uploads/schedule/gallery-16-clearing-plot.jpg",
+        "color": "#6E6A5F"
+      }
+    ],
+    "note": "All Sundays run as weather permits. Check your email for schedule changes."
+  },
+  "feed": {
+    "heading": "From the garden",
+    "text": "Share yours with #paradisegardenhayward.",
+    "photos": [
+      {
+        "photo": "/uploads/paradise/rail-01.webp",
+        "photoAlt": "A boy in orange gloves holding up a black radish"
+      },
+      {
+        "photo": "/uploads/paradise/rail-02.webp",
+        "photoAlt": "A goat nibbling lettuce at the garden fence"
+      },
+      {
+        "photo": "/uploads/paradise/rail-03.webp",
+        "photoAlt": "Lettuce seedlings growing in grow bags"
+      },
+      {
+        "photo": "/uploads/paradise/rail-04.webp",
+        "photoAlt": "Neighbors at a gingham table beside sunflowers"
+      },
+      {
+        "photo": "/uploads/paradise/rail-05.webp",
+        "photoAlt": "A garden steward in a Plantify sweatshirt smiling"
+      },
+      {
+        "photo": "/uploads/paradise/rail-06.webp",
+        "photoAlt": "A workshop teacher talking beside a flip chart"
+      },
+      {
+        "photo": "/uploads/paradise/rail-07.webp",
+        "photoAlt": "Grow bags with seedlings, seen from above"
+      },
+      {
+        "photo": "/uploads/paradise/rail-08.webp",
+        "photoAlt": "A pepper plant heavy with red fruit, a volunteer beside it"
+      }
+    ]
+  },
+  "visit": {
+    "heading": "Come on a Sunday.",
+    "facts": [
+      {
+        "title": "When",
+        "text": "Sundays, 11 AM to 2 PM, weather permitting"
+      },
+      {
+        "title": "Where",
+        "text": "20095 Mission Blvd, Hayward"
+      },
+      {
+        "title": "Area",
+        "text": "Unincorporated Alameda County, at the Cherryland and Ashland border"
+      },
+      {
+        "title": "Cost",
+        "text": "Free, all ages, no sign-up"
+      },
+      {
+        "title": "Parking",
+        "text": "Street parking"
+      }
+    ],
+    "directions": "https://www.google.com/maps/dir/?api=1&destination=37.6868304,-122.1026505",
+    "photo": "/uploads/pages/paradise-streetview.webp",
+    "photoAlt": "Paradise Community Garden from Mission Blvd, behind a chain-link fence with a Forestr.org banner",
+    "caption": "Mission Blvd street view: the fence line you see from the road.",
+    "mapSearch": "Paradise Community Garden, 20095 Mission Blvd, Hayward, CA 94541"
+  },
+  "lot": {
+    "heading": "A garden on a car lot",
+    "text": "The lot at 20095 Mission Blvd was a used car dealership. It belongs to Alameda County. ForestR and Plantify hold the lease together, and Plantify runs its programs here: the Sunday open garden, Grow With Us, and the community events.\n\nThe lot was wired once, but the copper was stripped and the power never came back. The garden runs with no electricity. Raised beds on wood-chip paths, a pergola, shade sails, a compost system, and the Plantify Patch, where Year 1 of Grow With Us went into the ground. Everything harvested feeds the season’s community meal or goes home with whoever picked it.",
+    "note": "Land: Alameda County. Lease held by ForestR and Plantify.",
+    "photo": "/uploads/pages/b-purple-closing-paradise-aerial.webp",
+    "photoAlt": "Overhead view of Paradise Community Garden, a corner lot of beds and white pipe trellises beside a street.",
+    "video": "/uploads/pages/paradise-drone-v2-1080.mp4",
+    "videoSmall": "/uploads/pages/paradise-drone-v2-720.mp4"
+  },
+  "touch": {
+    "heading": "Stay in touch",
+    "text": "Weekly garden updates by email",
+    "button": "Subscribe"
+  }
+}
