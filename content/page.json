@@ -1,5 +1,4 @@
 {
-  "description": "Open to the public every Sunday, 11 AM to 2 PM.",
   "hero": {
     "heading": "Paradise Community Garden",
     "line": "Open Sundays, 11 AM to 2 PM · 20095 Mission Blvd, Ashland",
@@ -109,9 +108,9 @@
   "program": {
     "heading": "Grow With Us",
     "label": "Seasonal program",
-    "text": "Participants are assigned their own plants and follow them through to harvest, learning soil, composting, pest management and irrigation.",
     "photo": "/uploads/paradise/gwu-banner-group-seated-2560.webp",
     "photoFocus": "50% 62%",
+    "text": "Participants are assigned their own plants and follow them through to harvest, learning soil, composting, pest management and irrigation.",
     "linkLabel": "See Grow With Us",
     "link": "https://www.plantify.org/grow-with-us.html",
     "credit": "Grow With Us is funded by Alameda County CDBG."
@@ -283,7 +282,7 @@
   },
   "lot": {
     "heading": "A garden on a car lot",
-    "text": "The lot at 20095 Mission Blvd was a used car dealership. It belongs to Alameda County. ForestR and Plantify hold the lease together, and Plantify runs its programs here: the Sunday open garden, Grow With Us, and the community events.\n\nThe lot was wired once, but the copper was stripped and the power never came back. The garden runs with no electricity. Raised beds on wood-chip paths, a pergola, shade sails, a compost system, and the Plantify Patch, where Year 1 of Grow With Us went into the ground. Everything harvested feeds the season’s community meal or goes home with whoever picked it.",
+    "text": "The lot at 20095 Mission Blvd was a used car dealership. It belongs to Alameda County.  Plantify and ForestR hold the lease together, and Plantify runs its programs here: the Sunday open garden, Grow With Us, and the community events.\n\nThe lot was wired once, but the copper was stripped and the power never came back. The garden runs with no electricity. Raised beds on wood-chip paths, a pergola, shade sails, a compost system, and the Plantify Patch, where Year 1 of Grow With Us went into the ground. Everything harvested feeds the season’s community meal or goes home with whoever picked it.",
     "note": "Land: Alameda County. Lease held by ForestR and Plantify.",
     "photo": "/uploads/pages/b-purple-closing-paradise-aerial.webp",
     "photoAlt": "Overhead view of Paradise Community Garden, a corner lot of beds and white pipe trellises beside a street.",
@@ -294,5 +293,6 @@
     "heading": "Stay in touch",
     "text": "Weekly garden updates by email",
     "button": "Subscribe"
-  }
+  },
+  "description": "Open to the public every Sunday, 11 AM to 2 PM."
 }
