@@ -9,7 +9,9 @@ const src = (value) => (value ?? '').replace(/^\//, '');
 const mark = (el, path) => el.setAttribute('data-tina-field', `${ID}---${path.startsWith('page.') ? path : `page.${path}`}`);
 
 const style = document.createElement('style');
-style.textContent = '[data-tina-field]{outline:2px dashed rgba(34,150,254,.5);outline-offset:2px}[data-tina-field]:hover{outline-color:#2296fe;cursor:pointer}';
+style.textContent = '[data-tina-field]{outline:2px dashed rgba(34,150,254,.5);outline-offset:2px}[data-tina-field]:hover{outline-color:#2296fe;cursor:pointer}'
+	// An empty photo stays visible here as a blank box, so it can still be clicked to pick one.
+	+ 'img[data-tina-field][hidden]{display:block!important;min-height:120px;background:#e8e4da;content:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27/%3E")}';
 
 let quickEdit = false;
 addEventListener('message', (e) => {
