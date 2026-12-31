@@ -24,8 +24,11 @@ export function binder(root, data, { src, mark = () => {} }) {
 		link(el, path) { el.setAttribute('href', get(data, path) || '#'); },
 		photo(el, path, altPath) {
 			const url = src(get(data, path));
-			if (el.getAttribute('src') !== url) {
-				el.setAttribute('src', url);
+			// No photo: hide the image, so it never shows as broken.
+			el.toggleAttribute('hidden', !url);
+			if (el.getAttribute('src') !== (url || null)) {
+				if (url) el.setAttribute('src', url);
+				else el.removeAttribute('src');
 				// The old photo's size no longer applies.
 				el.removeAttribute('width');
 				el.removeAttribute('height');
